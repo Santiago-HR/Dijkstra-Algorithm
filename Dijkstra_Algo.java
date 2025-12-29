@@ -1,6 +1,6 @@
 import java.io.*;
 
-public class DijkstraAlgorithm {
+public class Dijkstra_Algo {
 
     public static void main(String[] args) {
         String inputFile = "cop3503-dijkstra-input.txt";
